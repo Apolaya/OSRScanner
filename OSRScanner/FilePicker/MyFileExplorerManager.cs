@@ -13,7 +13,7 @@ namespace OSRScanner.FilePicker
     {
         string os = WhatOperatingSystem.Instance;
 
-        public virtual async Task<bool> ChooseFilesAsync(string os)
+        public virtual async Task ChooseFilesAsync(string os)
         {
             Console.WriteLine(@"USE THE CHILDREN CLASS TO CALL THIS METHOD");
             return false;

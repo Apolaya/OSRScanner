@@ -32,6 +32,7 @@ namespace OSRScanner.OsSingle
                         var os = Environment.OSVersion;
                         PlatformID Rawinstance = os.Platform;
                         instance = Rawinstance.ToString();
+                        singletonChecker = true;
                     }
 
                     return instance;

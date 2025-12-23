@@ -7,7 +7,7 @@ namespace OSRScanner.FilePicker
 {
     public class ChooseFiles : MyFileExplorerManager
     {
-        public  async override  Task<bool> ChooseFilesAsync(string os)
+        public  async override Task ChooseFilesAsync(string os)
         {
             try
             {
@@ -18,16 +18,16 @@ namespace OSRScanner.FilePicker
                 if (process == null)
                 {
                     Console.WriteLine("COULD NOT OPEN FILE ExPLORER");
-                    return false;
+                   
                 }
 
-                return true;
+                
             }
             catch (Exception ex)
             {
                 Console.WriteLine($"Error opening Explorere {ex}");
             }
-            return true;
+            
         }
     }
 }
