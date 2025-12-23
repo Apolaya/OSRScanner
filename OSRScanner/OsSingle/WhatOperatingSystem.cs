@@ -9,7 +9,7 @@ namespace OSRScanner.OsSingle
         /// <summary>
         /// Singleton Reference to the instance of operating system
         /// </summary>
-        private static PlatformID instance { get; set; }
+        private static string instance { get; set; }
         private static bool singletonChecker { get; set; } = false;
         
         private static readonly object padlock = new object();
@@ -20,7 +20,7 @@ namespace OSRScanner.OsSingle
             System.Console.WriteLine("__________________________________________________");
         }
         
-        public static PlatformID Instance
+        public static string Instance
         {
             get 
             {
@@ -30,7 +30,8 @@ namespace OSRScanner.OsSingle
                     {
                         Console.WriteLine($"This will be a {Environment.OSVersion}");
                         var os = Environment.OSVersion;
-                        instance = os.Platform;
+                        PlatformID Rawinstance = os.Platform;
+                        instance = Rawinstance.ToString();
                     }
 
                     return instance;
